@@ -20,4 +20,4 @@ Python · Java · C/C++ · SQL · YOLOv8 · ONNX Runtime · OpenCV · scikit-lea
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/feras-elsayed) · feras.r05@outlook.com
+[Website](https://firaselsayed.work) · [LinkedIn](https://www.linkedin.com/in/feras-elsayed) · feras.r05@outlook.com
